@@ -6,7 +6,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Saratov Oblast: Official Internet Portal of Legal Information (region64) · `russia/saratov/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-04 05:57 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-05 06:17 UTC**.
 - Acts held here: 1 546; current at the source: 1 546; changed at the source since the version held here: 0; no longer at the source: 0.
 - Not published: 0 (—); with no reason: 0.
 

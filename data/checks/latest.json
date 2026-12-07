@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:23:54Z",
+ "generated": "2026-12-07T06:20:33Z",
  "latest": {
   "pravo-saratov|russia/saratov/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1546,
     "source_in_scope": 1546
    },
-   "check_id": "ru-pravo-saratov-20261206T060507Z",
+   "check_id": "ru-pravo-saratov-20261207T060039Z",
    "commits": null,
    "corpus": "russia/saratov/acts",
    "error": null,
-   "finished": "2026-12-06T06:05:47Z",
+   "finished": "2026-12-07T06:01:18Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region64: 1546 law-type documents listed (every page read); 1546 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1546 law-type documents in block region64; newest published 2026-11-27",
    "source": "pravo-saratov",
-   "started": "2026-12-06T06:05:07Z",
+   "started": "2026-12-07T06:00:39Z",
    "unexplained": 0,
    "update": {
     "parts": []

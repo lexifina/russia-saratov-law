@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Saratov Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-13 15:05 UTC, Saratov Oblast: Official Internet Portal of Legal Information (region64): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-14 15:06 UTC, Saratov Oblast: Official Internet Portal of Legal Information (region64): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,15 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-14 15:06](checks/2026-12.md#ru-pravo-saratov-20261214t150645z) | pravo-saratov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 14:06](checks/2026-12.md#ru-pravo-saratov-20261214t140659z) | pravo-saratov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 13:06](checks/2026-12.md#ru-pravo-saratov-20261214t130614z) | pravo-saratov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 12:07](checks/2026-12.md#ru-pravo-saratov-20261214t120704z) | pravo-saratov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 11:06](checks/2026-12.md#ru-pravo-saratov-20261214t110614z) | pravo-saratov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 10:35](checks/2026-12.md#ru-pravo-saratov-20261214t103536z) | pravo-saratov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 09:05](checks/2026-12.md#ru-pravo-saratov-20261214t090552z) | pravo-saratov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 08:05](checks/2026-12.md#ru-pravo-saratov-20261214t080547z) | pravo-saratov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 05:17](checks/2026-12.md#ru-pravo-saratov-20261214t051757z) | pravo-saratov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-13 15:05](checks/2026-12.md#ru-pravo-saratov-20261213t150552z) | pravo-saratov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-13 14:06](checks/2026-12.md#ru-pravo-saratov-20261213t140607z) | pravo-saratov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-13 13:05](checks/2026-12.md#ru-pravo-saratov-20261213t130556z) | pravo-saratov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |

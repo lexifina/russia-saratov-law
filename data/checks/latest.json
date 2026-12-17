@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-16T15:11:31Z",
+ "generated": "2026-12-17T15:13:12Z",
  "latest": {
   "pravo-saratov|russia/saratov/acts": {
-   "attempt": 9,
+   "attempt": 8,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-saratov-20261216T150537Z",
+   "check_id": "ru-pravo-saratov-20261217T150607Z",
    "commits": null,
    "corpus": "russia/saratov/acts",
    "error": "RuntimeError: russia-saratov-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-16T15:05:38Z",
+   "finished": "2026-12-17T15:06:08Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-saratov",
-   "started": "2026-12-16T15:05:37Z",
+   "started": "2026-12-17T15:06:07Z",
    "unexplained": 0,
    "verify": null
   }

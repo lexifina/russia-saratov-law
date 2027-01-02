@@ -1,11 +1,13 @@
 # Saratov Oblast: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 26 versions, from 2026-02-02 (latest in force: 2026-11-27) · <http://publication.pravo.gov.ru/documents/block/region64>
+Законы 2026 · 28 versions, from 2026-02-02 (latest in force: 2026-12-21) · <http://publication.pravo.gov.ru/documents/block/region64>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
 | Закон № 1-ЗСО | [1-zso.md](1-zso.md) | 0 |  |
 | Закон № 10-ЗСО | [10-zso.md](10-zso.md) | 1 | 2026-03-05 |
+| Закон № 100-ЗСО | [100-zso.md](100-zso.md) | 1 | 2026-12-16 |
+| Закон № 101-ЗСО | [101-zso.md](101-zso.md) | 1 | 2026-12-21 |
 | Закон № 11-ЗСО | [11-zso.md](11-zso.md) | 1 | 2026-03-05 |
 | Закон № 12-ЗСО | [12-zso.md](12-zso.md) | 1 | 2026-03-12 |
 | Закон № 13-ЗСО | [13-zso.md](13-zso.md) | 1 | 2026-03-12 |
@@ -97,3 +99,8 @@
 | Закон № 92-ЗСО | [92-zso.md](92-zso.md) | 1 | 2026-11-27 |
 | Закон № 93-ЗСО | [93-zso.md](93-zso.md) | 1 | 2026-11-27 |
 | Закон № 94-ЗСО | [94-zso.md](94-zso.md) | 1 | 2026-11-27 |
+| Закон № 95-ЗСО | [95-zso.md](95-zso.md) | 1 | 2026-12-16 |
+| Закон № 96-ЗСО | [96-zso.md](96-zso.md) | 1 | 2026-12-16 |
+| Закон № 97-ЗСО | [97-zso.md](97-zso.md) | 1 | 2026-12-16 |
+| Закон № 98-ЗСО | [98-zso.md](98-zso.md) | 1 | 2026-12-16 |
+| Закон № 99-ЗСО | [99-zso.md](99-zso.md) | 1 | 2026-12-16 |
